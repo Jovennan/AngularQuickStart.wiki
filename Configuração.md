@@ -22,10 +22,13 @@ Certifique-se de ter [node e npm instalado](https://angular.io/docs/ts/latest/gu
 
 Execute as etapas *clone-to-launch* com estes comandos de terminal.
 
-git clone https://github.com/angular/quickstart.git quickstart
-cd quickstart
-npm install
-npm start
+`git clone https://github.com/angular/quickstart.git quickstart`
+
+`cd quickstart`
+
+`npm install`
+
+`npm start`
 
 ### O que há na QuickStart Seed?
 
