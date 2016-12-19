@@ -22,13 +22,15 @@ Certifique-se de ter [node e npm instalado](https://angular.io/docs/ts/latest/gu
 
 Execute as etapas *clone-to-launch* com estes comandos de terminal.
 
-`git clone https://github.com/angular/quickstart.git quickstart`
+```bash
+git clone https://github.com/angular/quickstart.git quickstart
 
-`cd quickstart`
+cd quickstart
 
-`npm install`
+npm install
 
-`npm start`
+npm start
+```
 
 ### O que há na QuickStart Seed?
 
@@ -40,47 +42,53 @@ Concentre-se nos seguintes três arquivos TypeScript (.ts) na pasta /app.
 
 **app.component.ts**
 
-`import { Component } from '@angular/core';`
+```js
+import { Component } from '@angular/core';
 
-`@Component({`
-  `selector: 'my-app',`
-  `template: `<h1>Hello {{name}}</h1>``
-`})`
-`export class AppComponent { name = 'Angular'; }`
+@Component({
+  selector: 'my-app',
+  template: `<h1>Hello {{name}}</h1>`
+})
+
+export class AppComponent { name = 'Angular'; }
+```
 
 **app.module.ts**
 
-`import { NgModule }      from '@angular/core';`
-`import { BrowserModule } from '@angular/platform-browser';`
-`import { AppComponent }  from './app.component';`
+```js
+import { NgModule }      from '@angular/core';
+import { BrowserModule } from '@angular/platform-browser';
+import { AppComponent }  from './app.component';
 
-`@NgModule({`
-  `imports:      [ BrowserModule ],`
-  `declarations: [ AppComponent ],`
-  `bootstrap:    [ AppComponent ]`
-`})`
-`export class AppModule { }`
+@NgModule({
+  imports:      [ BrowserModule ],
+  declarations: [ AppComponent ],
+  bootstrap:    [ AppComponent ]
+})
+
+export class AppModule { }
+
+```
 
 **main.ts**
 
-`import { platformBrowserDynamic } from '@angular/platform-browser-dynamic';`
-`import { AppModule }              from './app.module';`
+```js
+
+import { platformBrowserDynamic } from '@angular/platform-browser-dynamic';
+import { AppModule }              from './app.module';
 
 platformBrowserDynamic().bootstrapModule(AppModule);
 
+```
+
 Todos os guias e livros de receitas têm pelo menos esses arquivos principais. Cada arquivo tem um propósito distinto e evolui de forma independente à medida que a aplicação cresce.
 
-#### app.component.ts
 
-Define o mesmo AppComponent como aquele no playground do QuickStart. É o componente raiz do que se tornará uma árvore de componentes aninhados à medida que a aplicação evolui.
-
-#### app.module.ts
-
-Define AppModule, o módulo raiz que informa ao Angular como montar o aplicativo. Agora ele declara somente o AppComponent. Logo haverá mais componentes para declarar.
-
-#### main.ts
-
-Compila o aplicativo com o compilador JiT e inicia o aplicativo para ser executado no navegador. Essa é uma escolha razoável para o desenvolvimento da maioria dos projetos e é a única opção viável para uma amostra rodando em um ambiente de codificação ao vivo como Plunker. Você aprenderá sobre as opções alternativas de compilação e implantação mais adiante na documentação.
+Arquivo | Objetivo
+------------------------ | ------
+ `app.component.ts`    | Define o mesmo AppComponent como aquele no playground do QuickStart. É o componente        raiz do que se tornará uma árvore de componentes aninhados à medida que a aplicação evolui.
+ `app.module.ts`       | Define AppModule, o módulo raiz que informa ao Angular como montar o aplicativo. Agora ele declara somente o AppComponent. Logo haverá mais componentes para declarar.
+ `main.ts`             | Compila o aplicativo com o compilador JiT e inicia o aplicativo para ser executado no navegador. Essa é uma escolha razoável para o desenvolvimento da maioria dos projetos e é a única opção viável para uma amostra rodando em um ambiente de codificação ao vivo como Plunker. Você aprenderá sobre as opções alternativas de compilação e implantação mais adiante na documentação.
 
 
 
