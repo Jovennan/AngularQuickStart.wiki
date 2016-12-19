@@ -37,31 +37,31 @@ Concentre-se nos seguintes três arquivos TypeScript (.ts) na pasta /app.
 
 **app.component.ts**
 
-`import { Component } from '@angular/core';
+`import { Component } from '@angular/core';`
 
-@Component({
-  selector: 'my-app',
-  template: `<h1>Hello {{name}}</h1>`
-})
-export class AppComponent { name = 'Angular'; }`
+`@Component({`
+  `selector: 'my-app',`
+  `template: `<h1>Hello {{name}}</h1>``
+`})`
+`export class AppComponent { name = 'Angular'; }`
 
 **app.module.ts**
 
-'import { NgModule }      from '@angular/core';'
-import { BrowserModule } from '@angular/platform-browser';
-import { AppComponent }  from './app.component';
+`import { NgModule }      from '@angular/core';`
+`import { BrowserModule } from '@angular/platform-browser';`
+`import { AppComponent }  from './app.component';`
 
-@NgModule({
-  imports:      [ BrowserModule ],
-  declarations: [ AppComponent ],
-  bootstrap:    [ AppComponent ]
-})
-export class AppModule { }'
+`@NgModule({`
+  `imports:      [ BrowserModule ],`
+  `declarations: [ AppComponent ],`
+  `bootstrap:    [ AppComponent ]`
+`})`
+`export class AppModule { }`
 
 **main.ts**
 
 `import { platformBrowserDynamic } from '@angular/platform-browser-dynamic';`
-import { AppModule }              from './app.module';
+`import { AppModule }              from './app.module';`
 
 platformBrowserDynamic().bootstrapModule(AppModule);
 
