@@ -7,11 +7,11 @@ Instale o Angular QuickStart Seed para um desenvolvimento mais rápido e eficien
 
 ### Configurar um ambiente de desenvolvimento local
 
-O exemplo QuickStart live-coding é um playground angular. Não é onde você desenvolver uma aplicação real. Você deve desenvolver localmente em sua própria máquina ... e é também como pensamos que você deve aprender Angular.
+O exemplo [QuickStart live-coding](https://embed.plnkr.co/?show=preview&show=app/app.component.ts) é um playground angular, não é onde você vai desenvolver uma aplicação real. Você deve desenvolver localmente em sua própria máquina ... e é também como pensamos que você deve aprender Angular.
 
-Configurar um novo projeto em sua máquina é rápido e fácil com o QuickStart Seed, mantida em github.
+Configurar um novo projeto em sua máquina é rápido e fácil com o QuickStart Seed, mantida em [github](https://github.com/angular/quickstart).
 
-Certifique-se de ter node e npm instalado. Então ...
+Certifique-se de ter [node e npm instalado](https://angular.io/docs/ts/latest/guide/setup.html#!#install-prerequisites). Então ...
 
 1. Crie uma pasta de projeto (você pode chamá-la quickstart e renomeá-la mais tarde). 
 2. Clone ou faça o download do QuickStart Seed na pasta do projeto. 
