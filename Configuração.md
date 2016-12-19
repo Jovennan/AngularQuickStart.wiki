@@ -1,4 +1,4 @@
-
+> 
 
 
 ## **CONFIGURAÇÃO PARA O DESENVOLVIMENTO LOCAL**
@@ -35,19 +35,19 @@ Mas o verdadeiro propósito é fornecer uma base sólida para o desenvolvimento 
 
 Concentre-se nos seguintes três arquivos TypeScript (.ts) na pasta /app.
 
-app.component.ts
+**app.component.ts**
 
-'import { Component } from '@angular/core';
+`import { Component } from '@angular/core';
 
 @Component({
   selector: 'my-app',
   template: `<h1>Hello {{name}}</h1>`
 })
-export class AppComponent { name = 'Angular'; }'
+export class AppComponent { name = 'Angular'; }`
 
-app.module.ts
+**app.module.ts**
 
-'import { NgModule }      from '@angular/core';
+'import { NgModule }      from '@angular/core';'
 import { BrowserModule } from '@angular/platform-browser';
 import { AppComponent }  from './app.component';
 
@@ -58,12 +58,12 @@ import { AppComponent }  from './app.component';
 })
 export class AppModule { }'
 
-main.ts
+**main.ts**
 
-'import { platformBrowserDynamic } from '@angular/platform-browser-dynamic';
+`import { platformBrowserDynamic } from '@angular/platform-browser-dynamic';`
 import { AppModule }              from './app.module';
 
-platformBrowserDynamic().bootstrapModule(AppModule);'
+platformBrowserDynamic().bootstrapModule(AppModule);
 
 Todos os guias e livros de receitas têm pelo menos esses arquivos principais. Cada arquivo tem um propósito distinto e evolui de forma independente à medida que a aplicação cresce.
 
